@@ -1,0 +1,6 @@
+{
+  "name": "agent-held-analizador-de-texto-con-conteo-mormaa8b",
+  "version": "1.0.0",
+  "description": "Proyecto de Held [Gen11]: analizador de texto con conteo de palabras y estadisticas",
+  "main": "index.js"
+}
